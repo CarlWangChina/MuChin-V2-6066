@@ -22,21 +22,6 @@ The dataset is available in two main versions. **Note:** Some data files contain
 
 The MuChin dataset was constructed through the custom-built MuChin Music Annotation Platform (MMAP), utilizing a multi-stage, collaborative annotation process that engaged both amateur enthusiasts and professionals to capture diverse linguistic perspectives on music. Each musical piece was subjected to thorough annotations, including descriptive labels, structural segmentation (such as verses and choruses), and rhyme schemes, ensuring high-quality, semantically rich descriptions grounded in colloquial Chinese language. A subset of 1,000 songs has been publicly released as the first open-source benchmark for evaluating multimodal large language models' ability to understand and describe music in line with human perception. Additionally, the full collection of 6,066 songs is available for public use, providing an extensive resource for instruction fine-tuning and alignment training of music-oriented large models.
 
-## Citation
-We invite scholars and researchers to employ this resource broadly in their research initiatives. Proper reference to its use in academic publications is appreciated.
-If you use the MuChin benchmark or dataset in your research, please cite our paper:
-#### BibTeX
-```bibtex
-@inproceedings{wang2024muchin,
-  title     = {MuChin: A Chinese Colloquial Description Benchmark for Evaluating Language Models in the Field of Music},
-  author    = {Wang, Zihao and Li, Shuyu and Zhang, Tao and Wang, Qi and Yu, Pengfei and Luo, Jinyang and Liu, Yan and Xi, Ming and Zhang, Kejun},
-  booktitle = {Proceedings of the Thirty-Third International Joint Conference on
-               Artificial Intelligence},
-  pages     = {7771--7779},
-  year      = {2024},
-  month     = {8},
-}
-```
 
 # How the amateur-professional divide in musical language biases generative AI
 
